@@ -1,4 +1,4 @@
-# Source list for the Fonts app catalogue. `cargo run -p xtask -- fonts-catalogue` downloads every
+# Source list for the Fonts app catalogue. `cargo run -p catalogue -- make` downloads every
 # file, checks it and writes catalogue.json (sha256, size, preview). Edit this file, not the JSON.
 # Bump `version` for every change: the app takes a refreshed list only if its version is higher.
 version = 1

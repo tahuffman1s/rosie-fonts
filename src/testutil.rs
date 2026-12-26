@@ -27,7 +27,7 @@ pub fn blob(n: usize) -> Vec<u8> {
 /// Bitter-Regular from the Rosie checkout, if present.
 pub fn bitter() -> Option<PathBuf> {
     let p = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../rosie/assets/fonts/Bitter-Regular.ttf");
+        .join("../rosie/assets/fonts/Bitter-Regular.ttf");
     p.exists().then_some(p)
 }
 

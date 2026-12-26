@@ -31,7 +31,7 @@ Status: core library and Rosie UI done (`src/app.rs`, binary `fonts`); not yet t
 ## The catalogue
 
 Curated and checksum-pinned (URLs at fixed commits, sha256 and size per file). Source: `catalogue.src.toml`;
-`cargo run -p xtask -- fonts-catalogue` downloads, checks and writes `catalogue.json` (with previews), which is
+`cargo run -p catalogue -- make` downloads, checks and writes `catalogue.json` (with previews), which is
 compiled into the app. The app refreshes it from the signed `fonts-catalogue.json` in the rosie-apps releases
 (minisign, Rosie release key); a list is used only if its signature verifies and its version is newer.
 
@@ -53,3 +53,10 @@ Not run on the device or against GitHub over TLS. No search box. Update list run
 uninstall of fonts that were not installed by this app.
 
 The icon is `icon.svg`.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.

@@ -1,9 +1,9 @@
 [package]
 name = "rosie-fonts"
 version = "0.1.2"
-edition.workspace = true
-license.workspace = true
-repository.workspace = true
+edition = "2021"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/tahuffman1s/rosie-fonts"
 description = "Fonts: download freely licensed fonts into Rosie's user fonts folder (core library)"
 
 [lib]
@@ -14,8 +14,8 @@ name = "fonts"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app.workspace = true
-rosie-update.workspace = true
+rosie-app = { git = "https://github.com/tahuffman1s/rosie", rev = "f7861f5" }
+rosie-update = { git = "https://github.com/tahuffman1s/rosie", rev = "f7861f5" }
 ureq = { version = "2", default-features = false, features = ["tls"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -29,3 +29,13 @@ png = "0.17"
 
 [dev-dependencies]
 tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]
+members = ["catalogue"]

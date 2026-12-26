@@ -41,7 +41,7 @@ fn hex(d: &[u8]) -> String {
 
 fn bitter() -> Option<Vec<u8>> {
     let p = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../rosie/assets/fonts/Bitter-Regular.ttf");
+        .join("../rosie/assets/fonts/Bitter-Regular.ttf");
     std::fs::read(p).ok()
 }
 

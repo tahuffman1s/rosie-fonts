@@ -903,7 +903,7 @@ impl Fonts {
             return;
         };
         let candidates = [
-            "../../../rosie/assets/fonts/Bitter-Regular.ttf",
+            "../rosie/assets/fonts/Bitter-Regular.ttf",
             "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
             "/usr/share/fonts/TTF/DejaVuSerif.ttf",
         ];
