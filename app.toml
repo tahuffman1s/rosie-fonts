@@ -1,6 +1,6 @@
 id = "eros.fonts"
 name = "Fonts"
-version = "0.1.3"
+version = "0.1.4"
 description = "Download freely licensed reading fonts (serif, sans, mono, dyslexia-friendly, CJK and more) for the reader."
 exec = "bin/fonts"
 icon = "icon.svg"
